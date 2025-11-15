@@ -1,0 +1,38 @@
+# Node modules
+node_modules/
+
+# Hardhat cache and artifacts
+cache/
+artifacts/
+
+# Local environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Hardhat deployment data (optional, if you store scripts locally)
+deployments/
+
+# Mac system files
+.DS_Store
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Optional Hardhat coverage reports
+coverage/
+
+# Optional TypeChain generated files
+typechain/
